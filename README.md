@@ -1,30 +1,28 @@
-# Привет! Меня зовут Иван 👋
+# Привет! Меня зовут Иван
 
-Я **начинающий Python- и ML-разработчик**. Мой путь в IT начался с глубокого интереса к тому, "как всё устроено", что привело меня от системного мышления в машиностроении к захватывающему миру **машинного обучения и больших языковых моделей (LLM)**. Люблю бэкенд, инфраструктуру, чистый код и прикладное применение ИИ.
+Автоматизирую инженерные и бизнес-процессы AI-агентами: Python, LLM-оркестрация, бэкенд.
+Пришёл из машиностроения — знаю, как устроены реальные производства и документация.
 
-## 💡 Немного обо мне
-- 🔭 Сейчас активно работаю над pet-проектами, особенно сфокусирован на **LLM и нейросетях для автоматизации**.
-- 🌱 Изучаю: углубляюсь в **MLOps-процессы**, **Computer Vision** (потенциально, если будет интересно компании), активно развиваю **английский (A2 → B1)**, **Docker** и **PostgreSQL**.
-- 💬 Ценю **чистый и понятный код**, продуманные **архитектуры** и стремление видеть **осязаемый результат** своей работы. Обладаю системным мышлением и упорством в достижении целей.
+## Что делаю
 
-## 🛠 Мои навыки
-- **Языки:** Python, JavaScript (начальный), HTML, CSS
-- **Библиотеки/Фреймворки (Python):** PyTorch, Transformers, spaCy, pandas
-- **Базы данных:** PostgreSQL, SQLite
-- **Технологии/Инструменты:** REST API, Docker, Git, LLM (Large Language Models), RAG-системы, Fine-tuning LLM, MLOps (изучаю), ООП, Pytest, Telegram API
+- Собираю собственную платформу AI-агентов: чтение чертежей PDF → отчёты Excel,
+  техэкспедирование договоров и поставок, оркестрация через Hermes и MCP-серверы.
+- Пишу бэкенд на Django/DRF: REST API, Docker, PostgreSQL, CI, тесты.
+- Делаю Telegram-ботов для производственных задач.
 
-## 📂 Проекты
+## Навыки
 
-| Название | Описание | Стек |
-|----------|----------|------|
-| [RAG-система для производственного предприятия](https://github.com/Doczadrot/RPRZbOT) | Реализация RAG-системы с локальной LLM и интеграция в Telegram-бота для оптимизации производственных процессов. | Python, LLM (например, Llama2), Transformers, Telegram API, ChromaDB |
-| [Парсер вакансий с HeadHunter](https://github.com/Doczadrot/hh_parser_db) | Инструмент для сбора данных о компаниях и вакансиях с hh.ru через API и сохранения в PostgreSQL. | Python, PostgreSQL, HeadHunter API |
-| [Магазин электроники](https://github.com/Doczadrot/Shop_electro) | Проект для учета товаров и категорий с использованием принципов ООП и логирования. | Python, ООП, Pytest |
-| [Telegram Story Bot](https://github.com/Doczadrot/telegram-story-bot) | Бот для генерации интерактивных и увлекательных историй с использованием AI прямо в Telegram. | Python, AI, Telegram API, FSM |
+Python · Django/DRF · LLM, RAG, агенты · Telegram API · Docker · PostgreSQL · pytest · React/TypeScript (базово)
 
+## Проекты
 
+| Репозиторий | Что это | Стек |
+|---|---|---|
+| [DashbordGrandfayans](https://github.com/Doczadrot/DashbordGrandfayans) | Дашборд аналитики качества и продаж для маркетплейсов | React, TypeScript, Vercel |
+| [RPRZbOT](https://github.com/Doczadrot/RPRZbOT) | Telegram-бот системы безопасности производственного объекта | Python, Telegram API |
+| [Tracker_habits](https://github.com/Doczadrot/Tracker_habits) | Бэкенд трекера привычек с JWT и CI | Django, DRF, Docker |
+| [api_library](https://github.com/Doczadrot/api_library) | REST API библиотечного учёта | Django, DRF, PostgreSQL |
 
-## 📫 Связаться со мной
-- Telegram: https://t.me/RightNith
--
-## ⚡️ Fun fact
+## Контакты
+
+Telegram: [@RightNith](https://t.me/RightNith) · Почта: ivan.igra@yandex.ru
