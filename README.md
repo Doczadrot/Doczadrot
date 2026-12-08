@@ -1,28 +1,31 @@
-# Привет! Меня зовут Иван
+# Иван — Backend-разработчик
 
-Автоматизирую инженерные и бизнес-процессы AI-агентами: Python, LLM-оркестрация, бэкенд.
-Пришёл из машиностроения — знаю, как устроены реальные производства и документация.
+Python (Django, DRF) и TypeScript (React). Разработаю REST API и веб-интерфейсы.
+Тестирую код и измеряю его качество: pytest, Vitest, cyclomatic complexity,
+mutation coverage.
 
-## Что делаю
+## Избранные проекты
 
-- Собираю собственную платформу AI-агентов: чтение чертежей PDF → отчёты Excel,
-  техэкспедирование договоров и поставок, оркестрация через Hermes и MCP-серверы.
-- Пишу бэкенд на Django/DRF: REST API, Docker, PostgreSQL, CI, тесты.
-- Делаю Telegram-ботов для производственных задач.
+### DashbordGrandfayans
+Аналитическая панель качества продаж для маркетплейсов.
+- Стек: React 18, TypeScript, Vite, Chart.js, Vitest.
+- Данные загружаются из XLSX/CSV/TXT прямо в браузере, без бэкенда.
+- 34 модульных и компонентных теста. Сборка и типы проверяются CI-скриптами.
 
-## Навыки
+### RPRZbOT
+Telegram-бот системы безопасности производственного объекта.
+- Стек: Python, python-telegram-bot v20, Flask (webhook), Railway deploy.
+- Приём тревожных сообщений, геолокация, выдача ближайших укрытий, PDF-памятки.
 
-Python · Django/DRF · LLM, RAG, агенты · Telegram API · Docker · PostgreSQL · pytest · React/TypeScript (базово)
+### api_library
+REST API библиотечного учёта.
+- Стек: Django, DRF, SimpleJWT, PostgreSQL, drf-spectacular, Docker.
+- Читатели, книжные фонды, экземпляры, выдачи и штрафы. Тесты моделей и API.
 
-## Проекты
+### Tracker_habits
+Backend трекера привычек по мотивам «Атомных привычек».
+- Стек: Django, DRF, JWT, Celery, Docker, nginx, GitHub Actions.
 
-| Репозиторий | Что это | Стек |
-|---|---|---|
-| [DashbordGrandfayans](https://github.com/Doczadrot/DashbordGrandfayans) | Дашборд аналитики качества и продаж для маркетплейсов | React, TypeScript, Vercel |
-| [RPRZbOT](https://github.com/Doczadrot/RPRZbOT) | Telegram-бот системы безопасности производственного объекта | Python, Telegram API |
-| [Tracker_habits](https://github.com/Doczadrot/Tracker_habits) | Бэкенд трекера привычек с JWT и CI | Django, DRF, Docker |
-| [api_library](https://github.com/Doczadrot/api_library) | REST API библиотечного учёта | Django, DRF, PostgreSQL |
-
-## Контакты
-
-Telegram: [@RightNith](https://t.me/RightNith) · Почта: ivan.igra@yandex.ru
+## Инструменты качества
+git-filter-repo, coverage.py, мутационное тестирование (mutator),
+детекторы дублирования (dryer), метрика CRAP (crapper).
