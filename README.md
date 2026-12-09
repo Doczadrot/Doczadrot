@@ -10,11 +10,12 @@ mutation coverage.
 Аналитическая панель качества продаж для маркетплейсов.
 - Стек: React 18, TypeScript, Vite, Chart.js, Vitest.
 - Данные загружаются из XLSX/CSV/TXT прямо в браузере, без бэкенда.
-- 34 модульных и компонентных теста. Сборка и типы проверяются CI-скриптами.
+- 34 модульных и компонентных теста; типы и сборка проверяются в GitHub Actions.
+- Демо: https://dashbordgrandfayans.vercel.app
 
 ### RPRZbOT
 Telegram-бот системы безопасности производственного объекта.
-- Стек: Python, python-telegram-bot v20, Flask (webhook), Railway deploy.
+- Стек: Python, python-telegram-bot v20, Flask (webhook), Docker, pytest.
 - Приём тревожных сообщений, геолокация, выдача ближайших укрытий, PDF-памятки.
 
 ### api_library
